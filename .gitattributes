@@ -1,0 +1,3 @@
+templates/** linguist-detectable=false
+**/templates/** linguist-detectable=false
+static/** linguist-vendored=true
